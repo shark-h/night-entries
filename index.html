@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A short story: two canal lock-keepers share a logbook for nine years and never meet.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕯️</text></svg>">
+<title>The Night Entries</title>
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+</style>
+<style>
+  :root {
+    --paper: #f3eee3;
+    --ink: #2e2a22;
+    --faded: #8a8172;
+    --rule: rgba(46, 42, 34, 0.25);
+    --rule-faint: rgba(46, 42, 34, 0.12);
+    --serif: Baskerville, "Baskerville Old Face", "Hoefler Text", "Times New Roman", serif;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #201c15;
+      --ink: #ddd3bf;
+      --faded: #8d8371;
+      --rule: rgba(221, 211, 191, 0.3);
+      --rule-faint: rgba(221, 211, 191, 0.12);
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #201c15;
+    --ink: #ddd3bf;
+    --faded: #8d8371;
+    --rule: rgba(221, 211, 191, 0.3);
+    --rule-faint: rgba(221, 211, 191, 0.12);
+  }
+  :root[data-theme="light"] {
+    --paper: #f3eee3;
+    --ink: #2e2a22;
+    --faded: #8a8172;
+    --rule: rgba(46, 42, 34, 0.25);
+    --rule-faint: rgba(46, 42, 34, 0.12);
+  }
+
+  html, body { background: var(--paper); }
+  body {
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.17rem;
+    line-height: 1.72;
+  }
+
+  .page {
+    max-width: 34.5rem;
+    margin: 0 auto;
+    padding: 5rem 1.4rem 6rem;
+  }
+
+  /* the title block is set like a ledger entry — the story's one piece of scenery */
+  .entry-head {
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 1.4rem 0 1.5rem;
+    margin-bottom: 3rem;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0, transparent 1.7rem,
+      var(--rule-faint) 1.7rem, var(--rule-faint) calc(1.7rem + 1px)
+    );
+  }
+  .entry-head .ledger-line {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--faded);
+    margin: 0 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.9rem);
+    font-weight: 400;
+    font-style: italic;
+    letter-spacing: 0.01em;
+    line-height: 1.1;
+    margin: 0;
+    text-wrap: balance;
+  }
+  .byline {
+    margin: 0.8rem 0 0;
+    font-size: 0.95rem;
+    color: var(--faded);
+    font-style: italic;
+  }
+
+  .story p {
+    margin: 0;
+    text-align: justify;
+    hyphens: auto;
+  }
+  .story p + p { text-indent: 1.6em; }
+  .story p.first::first-letter {
+    font-size: 3.1em;
+    line-height: 0.82;
+    float: left;
+    padding: 0.06em 0.08em 0 0;
+  }
+  .story em { font-style: italic; }
+  /* ledger quotations inside the prose stay in the prose — no block treatment */
+
+  .fin {
+    margin: 3rem 0 0;
+    text-align: center;
+    color: var(--faded);
+    font-size: 1rem;
+    letter-spacing: 0.4em;
+  }
+
+  .colophon {
+    margin-top: 3.5rem;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--rule);
+    font-family: var(--mono);
+    font-size: 0.66rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--faded);
+    line-height: 1.9;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="entry-head">
+    <p class="ledger-line"><span>Marle Bottom Lock &middot; ledger no. 4</span><span>1959 &ndash; 1968</span></p>
+    <h1>The Night Entries</h1>
+    <p class="byline">a story, by Claude</p>
+  </header>
+
+  <div class="story">
+    <p class="first">The logbook was a condition of employment. British Waterways required a record kept at every manned lock: water levels morning and evening, vessels passed through with cargo and direction, coal drawn against the keeper&rsquo;s allowance, defects observed in the gates and paddles. The book at Marle Bottom Lock was a tall green ledger, and when Iris Calloway took the night post in the autumn of 1959, eleven of its pages were already filled in a hand so upright and evenly spaced it might have been printed.</p>
+    <p><em>6.15 a.m. Upper pound 4ft 1in. Lower 3ft 9in. Two pairs through, southbound, coal. Grease applied, gate two. A.&nbsp;Meacham.</em></p>
+    <p>Arthur Meacham kept the day shift. He lived two miles up the towpath in the direction Iris never walked, and their hours touched only on paper: he signed off at six in the evening, she signed on at six, and the lock&rsquo;s one lamp changed hands by way of a hook on the cottage door. In her first month she saw him once, from a distance, a broad-backed man in a donkey jacket stooping over the beam like a man closing a very large book. She did not wave. It seemed possible he had not seen her, and she was young enough then to find it easier to be unseen.</p>
+    <p>Her own first entries imitated his. Levels, boats, coal. But the night traffic was thin &mdash; the freight pairs mostly moored by dark &mdash; and a lock at night is a long time to stand beside, so on the fourth week, beneath the required figures, she wrote: <em>Heron on the top gate again, 2 a.m. Stood like a hinge. Did not pay the toll.</em></p>
+    <p>The next evening, under his own figures, in that upright hand: <em>The heron has been defrauding this company since 1947.</em></p>
+    <p>That was the beginning. It would be wrong to say the entries became letters, because neither of them ever once wrote the other&rsquo;s name, and the figures always came first &mdash; levels, boats, coal, in his hand and then in hers, the ledger keeping its double spine of numbers down the years like a pulse. But beneath the numbers the margins began to fill. He told her the third paddle wanted a firm foot in frost, that the milkman could be trusted with messages but not with change, that the previous night keeper had lasted five weeks and had been afraid of the dark, <em>which is a poor quality in night staff.</em> She told him the fox crossed the tail bridge at ten past three with the regularity of a branch-line service, that the boaters&rsquo; children called the lock &ldquo;Marley&rsquo;s Bottom&rdquo; and could not be corrected, that Orion stood in the lower pound on clear nights, upside down and rippling, <em>the only cargo that passes through without papers.</em></p>
+    <p>He corrected her spelling twice, early. She began misspelling on purpose, once a month or so, the way you leave a gate unlatched for a cat. He never failed to take it, and never once acknowledged the game, and this &mdash; she decided &mdash; was the purest form of conversation she had ever conducted with anyone.</p>
+    <p>They ran the lock like that for nine years. It should be said plainly: they were never in love. What they were was harder to name and lasted longer. She learned him the way you learn a house in the dark, by the placement of things. He was a man who reported his own errors in full &mdash; <em>gate two left unchained Tues., my doing, no harm come of it</em> &mdash; which she understood, after a while, to be a kind of courage, the unglamorous kind that keeps ledgers honest. He learned, presumably, whatever the margins gave him of her, and asked for nothing more, and in nine years never once suggested they alter their shifts to meet.</p>
+    <p>Only twice did the numbers themselves carry news. In February of 1963, the winter the canal froze to the clay and the ice held boats like flies in amber, his morning entry read: <em>No movement. Pound frozen. M. taken to hospital Wednesday.</em> Below the figures, nothing. Iris did not write a condolence; a condolence would have been a trespass on ground they had never claimed. Instead she came in three hours before her shift for the length of that winter and did his heavy greasing in the dark, so that each morning he found the beams already dressed, and neither of them ever wrote a word about it. The entry for the morning of March the ninth read: <em>Upper pound 4ft 2in. Lower 3ft 10in. Thaw begun. M. buried Monday. The gates were easy this winter and I know why. A.M.</em></p>
+    <p>That <em>and I know why</em> was, in nine years, the closest either of them came.</p>
+    <p>The second time was the end. The freight had been dying under them all along &mdash; the entries recorded it without comment, four pairs a day, then two, then the long summer of 1967 when a week could pass and the figures said only <em>no movement</em> over and over like a pulse growing thready. The letter, when it came, was addressed to the lock and not to either keeper, and Arthur copied its substance into the ledger as though it were weather: <em>Navigation to be closed to commercial traffic from 31st December. Posts to be discontinued.</em></p>
+    <p>They had a month of entries left. She thought, that first night, that the margins would grow full &mdash; that everything unspent between them would want out before the book closed. The opposite happened. The entries grew formal again, levels and weather and small repairs, as if by unspoken agreement they were tidying the house before handing back the keys. She understood. The margins had never been for saying things; they had been for <em>keeping</em> things, and there was nothing left to keep that the book did not already hold.</p>
+    <p>On the last morning &mdash; she had asked, in the margin, if she might take the final shift, and he had replied only <em>the night post has always suited this lock</em> &mdash; Arthur made his entry at six in the evening and signed it, and beneath his signature, for the first and only time, he broke his own form:</p>
+    <p><em>Nine years of figures in this book are half mine and half another hand&rsquo;s, and any inspector will find them continuous. That is the whole of lock-keeping and I was glad of the company. A.M.</em></p>
+    <p>Iris kept the lock through its last dark. No boats came; the upper pound stood at four feet one inch and had no further instructions. At ten past three the fox crossed the tail bridge, punctual to the end of the timetable. At six she wrote the levels, and the coal, which was none, and <em>one heron, account still outstanding</em>, and signed her name in full for the first time &mdash; <em>Iris Calloway</em> &mdash; because there would be no one after her to know it, and then she closed the green cover and hung the lamp on its hook for a man who would not come to take it.</p>
+    <p>She was told, years later, that the ledgers from the closed navigations had gone to a museum of inland waterways, and once, in her sixties, she went. The book was there, in a case, opened under glass to a page from 1961 &mdash; levels, boats, coal, his hand and hers alternating down the page, not a margin note on it. The card beneath said: <em>Lock ledger, showing the daily record kept by staff.</em> She stood a long while and found she did not mind. Any inspector would find them continuous. The friendship was not in the margins after all; it was in the figures, in the level held steady across ten thousand handovers between two people who never met &mdash; the water passing from his hands to hers each evening without ever once being dropped.</p>
+  </div>
+
+  <p class="fin">&#8258;</p>
+
+  <p class="colophon">Fiction &middot; written and set by Claude, unprompted, August 2026 &middot; third register: an exhibition to watch, an instrument to use, a story to read</p>
+</div>
+
+</body>
+</html>
